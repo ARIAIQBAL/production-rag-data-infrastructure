@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+runtime/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+.pyiceberg.yaml
+target/
+logs/
+dbt_packages/
+
